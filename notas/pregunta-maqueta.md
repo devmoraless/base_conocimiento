@@ -1,7 +1,7 @@
 ---
-titulo: ¿Maqueta o plan B? ¿Con motor o a mano?
+titulo: ¿Maqueta o plan B?
 tipo: pregunta
 estado: abierto
 tags: [pregunta, maqueta]
 ---
-Opciones: [[demo-con-maqueta]] / [[maqueta-edificio]] / [[torre-palitos]] o [[demo-plan-b]]. Si hay maqueta: ¿[[mesa-de-sismo]] con motor TT o empujando a mano?
+La estructura ya está elegida: [[torre-palitos]] sobre [[mesa-servo]] ([[demo-con-maqueta]]). Falta confirmar si se llega a tiempo con la maqueta o se presenta con el [[demo-plan-b]]. Relacionada con [[pregunta-torres]].

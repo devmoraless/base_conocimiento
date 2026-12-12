@@ -18,4 +18,4 @@ Se compara cada medición contra la línea base del edificio sano:
 
 Claude convierte ese cambio en un diagnóstico en lenguaje claro, siempre como tamizaje ([[limites]]).
 
-Avance: [[estado-prototipo]]. Posible evolución 3D: [[simulador-sismos]].
+Avance: [[estado-prototipo]]. Posible evolución 3D: [[simulacion-sismo-cdmx]].

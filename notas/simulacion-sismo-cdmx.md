@@ -4,7 +4,7 @@ tipo: propuesta
 estado: abierto
 tags: [simulacion, mapa-3d, maqueta, narracion]
 ---
-Investigación que desarrolla la idea del [[simulador-sismos]].
+Propuesta de simulación del sismo para la demo. Se le pide a Claude un escenario (por ejemplo, un sismo de 7.1 a 120 km) y se ve en el mapa y en la maqueta.
 
 ## Contexto
 - **Objetivo:** una simulación de sismo conectada a un proyecto físico. Una maqueta tiembla con la intensidad y duración que corresponden ([[maqueta-sincronizada]]), mientras un mapa 3D de la Ciudad de México muestra las ondas saliendo del epicentro y llegando a la ciudad ([[ondas-p-s]]), con los edificios oscilando un poco según la intensidad que reciben ([[modelo-simulacion]]). Claude narra un breve análisis ([[narracion-cues]]).

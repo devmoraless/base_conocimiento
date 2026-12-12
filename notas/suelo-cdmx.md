@@ -14,6 +14,6 @@ tags: [ciencia, suelo, cdmx]
 - El hundimiento regional ha cambiado los periodos del suelo en la zona de lago. En Lomas y Transición casi no hay variación.
 - En 1985 el sismo duró unos 90 s en el epicentro y casi el triple en la ciudad ([[sismos-referencia]]).
 
-Por qué importa: [[resonancia-edificios]]. Se usa en el [[modelo-simulacion]] y en la capa de zonas del [[simulador-sismos]].
+Por qué importa: [[resonancia-edificios]]. Se usa en el [[modelo-simulacion]] y en la [[simulacion-sismo-cdmx]].
 
 Fuente: [Simulación de sismo en CDMX con maqueta física](https://github.com/devmoraless/base_conocimiento/blob/main/fuentes/simulacion-sismo-cdmx.md)

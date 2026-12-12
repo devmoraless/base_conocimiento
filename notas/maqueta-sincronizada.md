@@ -20,6 +20,6 @@ tags: [maqueta, mesa, sincronizacion]
 - **Conexión:** por USB desde Chrome o por WiFi con un ESP32.
 - **Seguridad:** límites de recorrido y aceleración, botón físico de paro y arranque suave. La amplitud real se escala al recorrido de la mesa, y la narración lo debe aclarar.
 
-Mesa candidata: [[mesa-servo]]. Alternativas: [[mesa-de-sismo]], [[arduino-l298n]]. Parte de [[simulacion-sismo-cdmx]].
+Mesa: [[mesa-servo]]. Parte de [[simulacion-sismo-cdmx]].
 
 Fuente: [Simulación de sismo en CDMX con maqueta física](https://github.com/devmoraless/base_conocimiento/blob/main/fuentes/simulacion-sismo-cdmx.md)

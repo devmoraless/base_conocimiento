@@ -19,9 +19,9 @@ tags: [inicio, pitch]
 - Cómo: [[arquitectura]] ([[nodo-jetson]], [[plataforma-web]]) y el reto [[camara-tiembla]]
 - Avance: [[estado-prototipo]]
 - Demo: [[demo-guion]], [[demo-con-maqueta]], [[demo-plan-b]]
-- Maqueta: [[maqueta-edificio]] o [[torre-palitos]], sobre [[mesa-de-sismo]] / [[mesa-servo]]; [[medir-deterioro]]
+- Maqueta: [[torre-palitos]] sobre [[mesa-servo]]; [[armado-dos-caras]], [[medir-deterioro]]
 - Simulación del sismo: [[simulacion-sismo-cdmx]] ([[modelo-simulacion]], [[maqueta-sincronizada]], [[narracion-cues]], [[estilo-tinta]])
 - Ciencia sísmica: [[ondas-p-s]], [[suelo-cdmx]], [[resonancia-edificios]], [[sismos-referencia]], [[glosario-sismico]]
-- Decisiones: [[forma-prototipo]], [[simulador-sismos]] y las preguntas abiertas ([[pregunta-simulador]], [[pregunta-equipo]], [[pregunta-proyector]], [[pregunta-maqueta]], [[pregunta-torres]], [[pregunta-estilo-visual]])
+- Decisiones: [[forma-prototipo]] y las preguntas abiertas ([[pregunta-simulador]], [[pregunta-equipo]], [[pregunta-proyector]], [[pregunta-maqueta]], [[pregunta-torres]], [[pregunta-estilo-visual]])
 - Futuro: [[vision]], [[propuesta-gobierno]], con honestidad: [[limites]]
 - Logística: [[plan-domingo]], [[mensaje-organizadora]]

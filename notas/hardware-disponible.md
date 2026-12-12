@@ -4,10 +4,15 @@ tipo: recurso
 estado: referencia
 tags: [hardware, inventario]
 ---
+## Ya lo tenemos
 - Jetson Nano (caja Yahboom) + cámara CSI (parece IMX219; confirmar).
-- Motores amarillos TT (motorreductor), cargador Samsung USB 5 V con cable pelado (rojo/negro).
-- Extras NO necesarios para la versión fácil: Arduino Uno R3, 2× L298N (Steren y HW-095), boost 150 W (solo sube voltaje), fuente MB102, servo SG90, potenciómetro, motor plateado sin reductor (no sirve: gira demasiado rápido).
+- Arduino Uno R3.
+- Servo SG90 (el azul chico): se queda corto en cuanto le ponen peso.
+- Otros: motores amarillos TT, cargador Samsung USB 5 V, 2× L298N (Steren y HW-095), boost 150 W, fuente MB102, potenciómetro, motor plateado sin reductor.
 
-Por conseguir si se adopta la [[mesa-servo]]: servo MG996R y acelerómetro MPU6050.
+## Por conseguir
+- Servo MG996R para la [[mesa-servo]].
+- Acelerómetro MPU6050 para la azotea de la torre ([[medir-deterioro]]).
+- Materiales de la [[torre-palitos]] ([[torres-iguales]]).
 
-Usado en [[nodo-jetson]], [[mesa-de-sismo]], [[arduino-l298n]].
+Usado en [[nodo-jetson]] y [[mesa-servo]].

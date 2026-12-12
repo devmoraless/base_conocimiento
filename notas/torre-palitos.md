@@ -4,7 +4,7 @@ tipo: maqueta
 estado: propuesta
 tags: [maqueta, torre, palitos]
 ---
-Propuesta de estructura para la maqueta: varias torres iguales sobre una mesa vibratoria movida por un servo, que se **deterioran poco a poco hasta colapsar** para poder medir ese deterioro. Alternativa al [[maqueta-edificio]] de cartón y reglas.
+Propuesta de estructura para la maqueta: varias torres iguales sobre una mesa vibratoria movida por un servo, que se **deterioran poco a poco hasta colapsar** para poder medir ese deterioro. Es la estructura elegida para la maqueta.
 
 ## Objetivo y restricciones
 - Simular el movimiento de un sismo con un Arduino, un servo y una estructura física ([[mesa-servo]]).

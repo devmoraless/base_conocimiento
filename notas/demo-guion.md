@@ -9,7 +9,7 @@ tags: [demo, guion, presentacion]
 3. **Demo en vivo:** medición del edificio sano → verde en el mapa.
 4. **"Sismo" + daño** → la frecuencia baja → rojo + diagnóstico de Claude ([[plataforma-web]]).
 5. **Objeción resuelta:** movemos la cámara y la medición compensada se mantiene ([[demo-tripie]]).
-6. **Validación:** cámara vs acelerómetro / medición real en campo ([[validacion-phyphox]]).
+6. **Validación:** cámara vs acelerómetro / medición real en campo ([[validacion-acelerometro]]).
 7. **Visión** ([[vision]]) y **lo que pedimos** ([[propuesta-gobierno]]).
 
 Prioridad: que la demo funcione en vivo y sin fallar > features extra. Siempre tener plan B grabado ([[demo-plan-b]]).

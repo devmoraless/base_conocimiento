@@ -25,6 +25,6 @@ Ejemplo con 3 torres: 104 palitos, 9 cartones, 450 g de peso, 96 uniones, 2 pare
 - Numerar cada torre y anotar la hora de su última unión.
 - Probarlas con el mismo tiempo de secado, la misma amplitud y la misma frecuencia.
 
-Ver también [[lista-compras]] (maqueta de cartón) y [[pregunta-torres]].
+Ver también [[pregunta-torres]].
 
 Fuente: [Torre de palitos · mesa sísmica](https://github.com/devmoraless/base_conocimiento/blob/main/fuentes/torre-de-palitos-mesa-sismica.md)

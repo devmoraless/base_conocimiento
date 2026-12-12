@@ -4,10 +4,10 @@ tipo: demo
 estado: propuesta
 tags: [demo, maqueta]
 ---
-Versión original de la idea (ideal):
-- 2 edificios de cortante (2 y 4 pisos): pisos rígidos (MDF / cartón gris), columnas flexibles (reglas o segueta), monedas como peso, objetivo 2–6 Hz.
-- Daño repetible: diagonales de refuerzo removibles o tornillos aflojados.
-- Marcadores de color por piso, fondo liso, buena luz, cámara en tripié.
-- **Validación:** [[validacion-phyphox]].
+- **Maqueta:** varias [[torre-palitos]] iguales (3 pisos, palitos de paleta, pisos de cartón, monedas) sobre la [[mesa-servo]].
+- **Sismo:** la app con el mapa arranca el sismo; el Arduino mueve el servo con la amplitud y frecuencia que tocan ([[maqueta-sincronizada]]).
+- **Daño:** las uniones de pegamento blanco se aflojan con cada sacudida, la torre se deteriora poco a poco hasta colapsar ([[pegamento-deterioro]]). Si se quiere más resistencia, diagonales de abatelenguas.
+- **Medición:** la cámara mide la frecuencia natural de la torre y ve cómo baja con el daño; el acelerómetro MPU6050 en la azotea lo confirma ([[medir-deterioro]], [[validacion-acelerometro]]).
+- Cada prueba destruye su torre: llevar una de más para ensayar.
 
-La última propuesta simplifica a **1 edificio de 3 pisos**: ver [[maqueta-edificio]], [[mesa-de-sismo]], [[maqueta-medicion]]. Decisión pendiente: [[pregunta-maqueta]].
+Decisión pendiente: [[pregunta-maqueta]], [[pregunta-torres]].

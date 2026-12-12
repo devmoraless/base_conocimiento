@@ -14,4 +14,4 @@ Es la primera objeción que va a hacer cualquiera. Nuestra respuesta, en capas:
 
 **En el prototipo del domingo están implementadas la 2 y la 3** ([[estado-prototipo]]). Prueba sintética: con la cámara moviéndose más que el edificio, la medición cruda marca la frecuencia de la cámara (1.3 Hz) y la compensada recupera la del edificio (4.2 Hz).
 
-Momento de demo asociado: [[demo-tripie]]. En la maqueta, los puntos de referencia van fuera de la base deslizante ([[maqueta-medicion]]).
+Momento de demo asociado: [[demo-tripie]]. En la maqueta, los puntos de referencia van fuera de la mesa que se mueve ([[medir-deterioro]]).
